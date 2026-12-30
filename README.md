@@ -15,3 +15,12 @@ description: >-
 - <https://github.com/monstar-lab-oss/honkit-ghpages-action/blob/main/entrypoint.sh>
 - <https://github.com/zeromicro/zero-doc/blob/main/.github/workflows/build.yml>
 - <https://github.com/tuliren/publish-gitbook>
+
+[![CI](https://github.com/svg153/gitbook-example/actions/workflows/ci.yml/badge.svg)](https://github.com/svg153/gitbook-example/actions/workflows/ci.yml)
+
+## Architecture
+
+```mermaid
+flowchart LR
+  M[GitBook markdown] --> B[GitBook build] --> P[Published book]
+```
